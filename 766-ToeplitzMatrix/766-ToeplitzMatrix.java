@@ -1,4 +1,4 @@
-// Last updated: 12/24/2026, 2:47:59 PM
+// Last updated: 12/24/2026, 2:50:36 PM
 1class Solution {
 2    public boolean isToeplitzMatrix(int[][] matrix) {
 3        for(int i=1;i<matrix.length;i++){
